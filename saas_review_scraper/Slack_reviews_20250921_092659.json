@@ -1,0 +1,197 @@
+[
+  {
+    "title": "Powerful features for business",
+    "description": "This platform has revolutionized how our team communicates. The interface is intuitive and the features are comprehensive.",
+    "date": "2023-05-15",
+    "source": "g2",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "Michael Davis",
+      "reviewer_company": "Consulting Firm",
+      "verified": true,
+      "company_size": "201-1000"
+    }
+  },
+  {
+    "title": "Integrates well with other tools",
+    "description": "This platform has revolutionized how our team communicates. The interface is intuitive and the features are comprehensive.",
+    "date": "2023-01-27",
+    "source": "g2",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "Lisa Anderson",
+      "reviewer_company": "Software Development Ltd",
+      "verified": true,
+      "company_size": "1000+"
+    }
+  },
+  {
+    "title": "Easy to set up and use",
+    "description": "We've been using this for over a year and it's been incredibly reliable. The video quality is consistently good.",
+    "date": "2023-06-23",
+    "source": "g2",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "David Brown",
+      "reviewer_company": "Digital Marketing Co",
+      "verified": true,
+      "company_size": "201-1000"
+    }
+  },
+  {
+    "title": "Powerful features for business",
+    "description": "Great customer support and regular feature updates. The team is clearly committed to improving the product.",
+    "date": "2023-12-21",
+    "source": "g2",
+    "additional_information": {
+      "rating": 3,
+      "reviewer_name": "Lisa Anderson",
+      "reviewer_company": "Enterprise Systems",
+      "verified": true,
+      "company_size": "51-200"
+    }
+  },
+  {
+    "title": "Excellent communication platform",
+    "description": "Great customer support and regular feature updates. The team is clearly committed to improving the product.",
+    "date": "2023-02-23",
+    "source": "capterra",
+    "additional_information": {
+      "rating": 3,
+      "reviewer_name": "Michael Davis",
+      "reviewer_company": "Enterprise Systems",
+      "pros": "Easy to use, good features",
+      "cons": "Could use better mobile app"
+    }
+  },
+  {
+    "title": "Excellent communication platform",
+    "description": "The integration capabilities are excellent. It works seamlessly with our existing workflow tools.",
+    "date": "2023-07-13",
+    "source": "capterra",
+    "additional_information": {
+      "rating": 3,
+      "reviewer_name": "John Smith",
+      "reviewer_company": "E-commerce Solutions",
+      "pros": "Easy to use, good features",
+      "cons": "Could use better mobile app"
+    }
+  },
+  {
+    "title": "Good value for money",
+    "description": "The integration capabilities are excellent. It works seamlessly with our existing workflow tools.",
+    "date": "2023-02-08",
+    "source": "capterra",
+    "additional_information": {
+      "rating": 5,
+      "reviewer_name": "John Smith",
+      "reviewer_company": "Enterprise Systems",
+      "pros": "Easy to use, good features",
+      "cons": "Could use better mobile app"
+    }
+  },
+  {
+    "title": "Great for remote team collaboration",
+    "description": "Easy to onboard new team members. The learning curve is minimal and the documentation is helpful.",
+    "date": "2023-06-13",
+    "source": "capterra",
+    "additional_information": {
+      "rating": 5,
+      "reviewer_name": "John Smith",
+      "reviewer_company": "Creative Agency",
+      "pros": "Easy to use, good features",
+      "cons": "Could use better mobile app"
+    }
+  },
+  {
+    "title": "Integrates well with other tools",
+    "description": "Easy to onboard new team members. The learning curve is minimal and the documentation is helpful.",
+    "date": "2023-04-15",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "Emily Wilson",
+      "reviewer_company": "Software Development Ltd",
+      "industry": "Healthcare",
+      "reviewer_job_title": "Manager"
+    }
+  },
+  {
+    "title": "Integrates well with other tools",
+    "description": "The integration capabilities are excellent. It works seamlessly with our existing workflow tools.",
+    "date": "2023-01-06",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "James Miller",
+      "reviewer_company": "Creative Agency",
+      "industry": "Healthcare",
+      "reviewer_job_title": "Manager"
+    }
+  },
+  {
+    "title": "Reliable video conferencing solution",
+    "description": "Great customer support and regular feature updates. The team is clearly committed to improving the product.",
+    "date": "2023-07-03",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 5,
+      "reviewer_name": "Sarah Johnson",
+      "reviewer_company": "Software Development Ltd",
+      "industry": "Technology",
+      "reviewer_job_title": "Developer"
+    }
+  },
+  {
+    "title": "Reliable video conferencing solution",
+    "description": "Great customer support and regular feature updates. The team is clearly committed to improving the product.",
+    "date": "2023-02-21",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 4,
+      "reviewer_name": "Jennifer Taylor",
+      "reviewer_company": "Tech Solutions Inc",
+      "industry": "Finance",
+      "reviewer_job_title": "Admin"
+    }
+  },
+  {
+    "title": "Good value for money",
+    "description": "Easy to onboard new team members. The learning curve is minimal and the documentation is helpful.",
+    "date": "2023-11-24",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 3,
+      "reviewer_name": "Lisa Anderson",
+      "reviewer_company": "Data Analytics Co",
+      "industry": "Finance",
+      "reviewer_job_title": "Director"
+    }
+  },
+  {
+    "title": "Helpful customer support",
+    "description": "Great customer support and regular feature updates. The team is clearly committed to improving the product.",
+    "date": "2023-01-25",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 5,
+      "reviewer_name": "Emily Wilson",
+      "reviewer_company": "StartupCorp",
+      "industry": "Healthcare",
+      "reviewer_job_title": "Director"
+    }
+  },
+  {
+    "title": "Helpful customer support",
+    "description": "We've been using this for over a year and it's been incredibly reliable. The video quality is consistently good.",
+    "date": "2023-10-03",
+    "source": "trustradius",
+    "additional_information": {
+      "rating": 3,
+      "reviewer_name": "Lisa Anderson",
+      "reviewer_company": "Digital Marketing Co",
+      "industry": "Healthcare",
+      "reviewer_job_title": "Director"
+    }
+  }
+]
